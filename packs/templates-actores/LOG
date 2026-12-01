@@ -1,14 +1,14 @@
-2026/11/20-12:02:28.817 26e8 Recovering log #320
-2026/11/20-12:02:28.831 26e8 Delete type=0 #320
-2026/11/20-12:02:28.831 26e8 Delete type=3 #318
-2026/11/20-12:28:51.701 ca4 Level-0 table #325: started
-2026/11/20-12:28:51.710 ca4 Level-0 table #325: 124521 bytes OK
-2026/11/20-12:28:51.715 ca4 Delete type=0 #323
-2026/11/20-12:28:51.717 ca4 Manual compaction at level-0 from '!actors!H1bx6wAkMkDwKsua' @ 72057594037927935 : 1 .. '!actors!xAxyV5H72qbJI3HX' @ 0 : 0; will stop at '!actors!xAxyV5H72qbJI3HX' @ 40 : 1
-2026/11/20-12:28:51.717 ca4 Compacting 1@0 + 1@1 files
-2026/11/20-12:28:51.724 ca4 Generated table #326@0: 2 keys, 124521 bytes
-2026/11/20-12:28:51.724 ca4 Compacted 1@0 + 1@1 files => 124521 bytes
-2026/11/20-12:28:51.727 ca4 compacted to: files[ 0 1 0 0 0 0 0 ]
-2026/11/20-12:28:51.727 ca4 Delete type=2 #313
-2026/11/20-12:28:51.727 ca4 Delete type=2 #325
-2026/11/20-12:28:51.742 ca4 Manual compaction at level-0 from '!actors!xAxyV5H72qbJI3HX' @ 40 : 1 .. '!actors!xAxyV5H72qbJI3HX' @ 0 : 0; will stop at (end)
+2026/12/01-18:22:48.061 3d08 Recovering log #324
+2026/12/01-18:22:48.070 3d08 Delete type=0 #324
+2026/12/01-18:22:48.070 3d08 Delete type=3 #322
+2026/12/01-18:42:28.826 3070 Level-0 table #330: started
+2026/12/01-18:42:28.832 3070 Level-0 table #330: 124720 bytes OK
+2026/12/01-18:42:28.834 3070 Delete type=0 #328
+2026/12/01-18:42:28.837 3070 Manual compaction at level-0 from '!actors!H1bx6wAkMkDwKsua' @ 72057594037927935 : 1 .. '!actors!xAxyV5H72qbJI3HX' @ 0 : 0; will stop at '!actors!xAxyV5H72qbJI3HX' @ 42 : 1
+2026/12/01-18:42:28.838 3070 Compacting 1@0 + 1@1 files
+2026/12/01-18:42:28.843 3070 Generated table #331@0: 2 keys, 124720 bytes
+2026/12/01-18:42:28.843 3070 Compacted 1@0 + 1@1 files => 124720 bytes
+2026/12/01-18:42:28.844 3070 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/01-18:42:28.845 3070 Delete type=2 #326
+2026/12/01-18:42:28.845 3070 Delete type=2 #330
+2026/12/01-18:42:28.851 3070 Manual compaction at level-0 from '!actors!xAxyV5H72qbJI3HX' @ 42 : 1 .. '!actors!xAxyV5H72qbJI3HX' @ 0 : 0; will stop at (end)

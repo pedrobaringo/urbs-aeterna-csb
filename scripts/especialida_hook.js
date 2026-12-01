@@ -237,7 +237,7 @@ Hooks.on("renderChatMessage", (message, html, data) => {
             resultslabels += '<li class="roll riwhite d6">' + reroll.terms[0].getResultLabel(finalDiceMapping[i]) + '</li>';
         }
         
-        let messageTable = "<h1>" + hablab + "</h1><h2 style='text-align:center'>Repitiendo dados del Objetivo</h2><div class='dice-roll'><div class='dice-result'><div class='dice-tooltip'><section class='tooltip-part'><div class='dice'><ol class='dice-rolls'>" + resultslabels + "</ol></div></section></div></div></div><hr /><h2>Magnitud: " + magnitudFinal + "</h2>" + chatvitamess;
+        let messageTable = "<h1>" + hablab + "</h1><h2 style='text-align:center'>Repitiendo dados de Magia</h2><div class='dice-roll'><div class='dice-result'><div class='dice-tooltip'><section class='tooltip-part'><div class='dice'><ol class='dice-rolls'>" + resultslabels + "</ol></div></section></div></div></div><hr /><h2>Magnitud: " + magnitudFinal + "</h2>" + chatvitamess;
         
         await ChatMessage.create({
             user: game.user._id,
